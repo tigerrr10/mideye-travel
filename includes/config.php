@@ -1,13 +1,9 @@
 <?php
-$host = "localhost";
-$user = "root";
-$password = "";
-$database = "mideye_travel";
+declare(strict_types=1);
 /**
  * MidEye — database and app settings.
  * Adjust for XAMPP/WAMP/cPanel (relative URLs work from project root).
  */
-declare(strict_types=1);
 
 if (!defined('MIDYEYE_ROOT')) {
     define('MIDYEYE_ROOT', dirname(__DIR__));

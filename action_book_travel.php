@@ -66,7 +66,7 @@ try {
     $curCode = $currency === 'SOS' ? 'SOS' : 'USD';
     $ins = $pdo->prepare(
         'INSERT INTO bookings (user_id, schedule_id, from_city, to_city, travel_date, transport_type, seat_no, price, currency, payment_method, payment_status, booking_ref)
-         VALUES (?,?,?,?,?,?,?,?,NULL,\'pending\',?)'
+         VALUES (?,?,?,?,?,?,?,?,?,NULL,\'pending\',?)'
     );
     $ins->execute([
         (int) $user['id'],
